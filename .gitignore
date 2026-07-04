@@ -1,0 +1,15 @@
+# Build artifacts
+build/
+bin/
+CMakeCache.txt
+CMakeFiles/
+*.o
+*.a
+*.dylib
+
+# Logs
+logs/
+
+# IDEs
+.vscode/
+.DS_Store

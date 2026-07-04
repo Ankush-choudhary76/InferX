@@ -1,0 +1,23 @@
+{
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8080,
+    "network_threads": 2
+  },
+  "thread_pool": {
+    "workers": 8
+  },
+  "logging": {
+    "level": "info",
+    "directory": "logs"
+  },
+  "security": {
+    "api_key": "sk-inference-123",
+    "rate_limit_per_second": 100
+  },
+  "inference": {
+    "max_batch_size": 8,
+    "batch_timeout_ms": 10,
+    "cache_capacity": 1000
+  }
+}
